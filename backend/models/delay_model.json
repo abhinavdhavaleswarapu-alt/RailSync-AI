@@ -1,0 +1,21 @@
+{
+    "model_name": "Linear Regression",
+    "features": [
+        "previous_delay",
+        "hour",
+        "day_of_week",
+        "weather",
+        "track_work",
+        "congestion"
+    ],
+    "intercept": -0.4479746025965732,
+    "coefficients": [
+        0.8534141524277661,
+        0.07383849077858344,
+        0.3906299659869641,
+        5.040825046131963,
+        7.92603758706736,
+        1.8154030775084675
+    ],
+    "data_source": "Synthetic"
+}

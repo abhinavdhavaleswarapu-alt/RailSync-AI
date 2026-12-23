@@ -1,0 +1,10 @@
+{
+    "selected_model": "Linear Regression",
+    "total_records": 5000,
+    "training_records": 4000,
+    "testing_records": 1000,
+    "mae": 2.714,
+    "rmse": 3.392,
+    "r2": 0.9585,
+    "data_source": "Synthetic"
+}
